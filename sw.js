@@ -1,6 +1,6 @@
 // オフライン用。ゲーム本体を端末に保存し、次からは通信なしで開く
-const GAME='futatsu-game-6ef3d1fc65', FONTS='futatsu-fonts';
-const FILES=['./','manifest.webmanifest','icon-192.png','icon-512.png','apple-touch-icon.png'];
+const GAME='futatsu-game-8083261821', FONTS='futatsu-fonts';
+const FILES=['./','manifest.webmanifest','icon-192.png','icon-512.png','icon-maskable.png','apple-touch-icon.png'];
 const isFont=u=>/^https:\/\/fonts\.(googleapis|gstatic)\.com\//.test(u);
 self.addEventListener('install',e=>e.waitUntil(caches.open(GAME).then(c=>c.addAll(FILES.map(f=>new Request(f,{cache:'reload'})))).then(()=>self.skipWaiting())));
 // 同じ github.io にある ほかのアプリの保存には触らない
